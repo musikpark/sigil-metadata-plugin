@@ -1,2 +1,5 @@
 # sigil-metadata-plugin
-Sigil plugin for metadata editing (*ai slog, lang:ko)
+
+Sigil plugin for metadata editing (lang:ko).
+
+Compress and use.
