@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin>
+  <name>NovelMeta</name>
+  <type>edit</type>
+  <author>OpenAI</author>
+  <description>EPUB 3 작품 정보, 참여자와 역할, 장르, 태그, 연재 상태와 페이지 방향을 편집합니다.</description>
+  <engine>python3.4</engine>
+  <version>2.2.0</version>
+  <oslist>win</oslist>
+  <autostart>true</autostart>
+  <autoclose>true</autoclose>
+</plugin>
